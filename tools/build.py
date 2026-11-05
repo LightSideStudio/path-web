@@ -16,7 +16,7 @@ BASE = "https://lightsidestudio.github.io/path-web/"
 EMAIL = "path@lightsidestudio.com"
 # Cuando la app esté publicada, su enlace aquí: el botón se activa solo.
 APPSTORE_URL = ""
-UPDATED = {"es": "11 de octubre de 2026", "en": "October 11, 2026"}
+UPDATED = {"es": "5 de noviembre de 2026", "en": "November 5, 2026"}
 
 COPY = {
     "es": {
@@ -114,7 +114,7 @@ PRIVACY = {
                 "Para dibujar el mapa, la app descarga imágenes de Apple Maps y de OpenTopoMap. Esos servicios reciben la petición de la zona del mapa que se muestra y tu dirección IP, como cualquier página web, pero no tu identidad ni tu actividad. Se rigen por sus propias políticas: <a href=\"https://www.apple.com/es/legal/privacy/\">Apple</a> y <a href=\"https://opentopomap.org/about\">OpenTopoMap</a>.",
             ]),
             ("Lo que compartes tú", [
-                "Si exportas una actividad o compartes una ruta, el archivo va a donde tú elijas (Mail, Mensajes, Archivos…). Si guardas una actividad en Salud, las apps a las que tú hayas dado permiso en Salud, como Strava, podrán leerla.",
+                "Si exportas una actividad, compartes su imagen o compartes una ruta, el archivo va a donde tú elijas (Mail, Mensajes, Instagram, Archivos…). Para guardar una imagen en Fotos, la app te pide permiso solo para añadirla: no ve tus fotos. Si guardas una actividad en Salud, las apps a las que tú hayas dado permiso en Salud, como Strava, podrán leerla.",
             ]),
             ("Publicidad y analítica", ["Path no lleva publicidad ni herramientas de analítica o seguimiento de terceros."]),
             ("Tus derechos", [
@@ -140,7 +140,7 @@ PRIVACY = {
                 "To draw the map, the app downloads images from Apple Maps and OpenTopoMap. Those services receive the request for the map area being shown and your IP address, like any website, but not your identity or your activity. They follow their own policies: <a href=\"https://www.apple.com/legal/privacy/\">Apple</a> and <a href=\"https://opentopomap.org/about\">OpenTopoMap</a>.",
             ]),
             ("What you share", [
-                "If you export an activity or share a route, the file goes wherever you choose (Mail, Messages, Files…). If you save an activity to Health, the apps you've allowed in Health, such as Strava, can read it.",
+                "If you export an activity, share its image or share a route, the file goes wherever you choose (Mail, Messages, Instagram, Files…). To save an image to Photos, the app asks for permission only to add it: it can't see your photos. If you save an activity to Health, the apps you've allowed in Health, such as Strava, can read it.",
             ]),
             ("Ads and analytics", ["Path has no ads and no third-party analytics or tracking."]),
             ("Your rights", [
