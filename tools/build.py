@@ -15,8 +15,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://lightsidestudio.github.io/path-web/"
 EMAIL = "path@lightsidestudio.com"
 # Cuando la app esté publicada, su enlace aquí: el botón se activa solo.
-APPSTORE_URL = ""
-UPDATED = {"es": "28 de diciembre de 2026", "en": "December 28, 2026"}
+APPSTORE_URL = "https://apps.apple.com/app/id6821701254"
+UPDATED = {"es": "29 de diciembre de 2026", "en": "December 29, 2026"}
 
 COPY = {
     "es": {
@@ -47,7 +47,7 @@ COPY = {
         "standalone": "Graba, navega y guarda en Salud aunque te dejes el iPhone en casa. Con la muñeca bajada, el punto sigue avanzando.",
         "shots_label": "Capturas",
         "shots_title": "Así se ve.",
-        "shots": ["01-hero", "02-navegar", "03-conectadas", "04-mapas", "05-analisis", "06-deportes", "07-independiente", "08-zonas"],
+        "shots": ["01-hero", "02-dibujar", "03-navegar", "04-conectadas", "05-mapas", "06-analisis", "07-deportes", "08-independiente", "09-zonas"],
         "free_title": "Gratis. Sin letra pequeña.",
         "free": ["Sin anuncios", "Sin suscripciones", "Sin cuenta ni registro", "Tus datos se quedan en tus dispositivos"],
         "close_title": "Sal a la <em>montaña</em>.",
@@ -84,7 +84,7 @@ COPY = {
         "standalone": "Record, navigate and save to Health even if you leave your iPhone at home. With your wrist down, the dot keeps moving.",
         "shots_label": "Screenshots",
         "shots_title": "Take a look.",
-        "shots": ["01-hero", "02-navigate", "03-connected", "04-maps", "05-analysis", "06-sports", "07-standalone", "08-zones"],
+        "shots": ["01-hero", "02-draw", "03-navigate", "04-connected", "05-maps", "06-analysis", "07-sports", "08-standalone", "09-zones"],
         "free_title": "Free. No fine print.",
         "free": ["No ads", "No subscriptions", "No account, no sign-up", "Your data stays on your devices"],
         "close_title": "Head for the <em>mountains</em>.",
