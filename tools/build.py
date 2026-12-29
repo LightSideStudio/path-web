@@ -30,7 +30,7 @@ COPY = {
         "soon": "Muy pronto en el App Store",
         "kicker": "The way is yours",
         "h1": "Tu montaña, <em>en la muñeca</em>.",
-        "sub": "Graba y navega cualquier ruta con el Apple Watch. El iPhone, solo para prepararla.",
+        "sub": "Graba y navega cualquier ruta con el Apple Watch. ¿Sin reloj? También con el iPhone.",
         "note": "Gratis · Sin anuncios · Sin suscripciones",
         "features_label": "Qué hace",
         "features_title": "Todo lo de la montaña, sin complicaciones.",
@@ -67,7 +67,7 @@ COPY = {
         "soon": "Coming soon to the App Store",
         "kicker": "The way is yours",
         "h1": "Your mountain, <em>on your wrist</em>.",
-        "sub": "Record and navigate any route with your Apple Watch. Your iPhone is just for planning.",
+        "sub": "Record and navigate any route with your Apple Watch. No watch? Your iPhone does it too.",
         "note": "Free · No ads · No subscriptions",
         "features_label": "Features",
         "features_title": "Everything for the mountains, without the hassle.",
@@ -104,7 +104,7 @@ PRIVACY = {
         "sections": [
             ("Responsable", [f"LightSide Studio, estudio dirigido por Lucas Longueira. Contacto para cualquier cuestión de privacidad: <a href=\"mailto:{EMAIL}\">{EMAIL}</a>."]),
             ("Qué datos usa la app y dónde se quedan", [
-                "<strong>Ubicación</strong>: para situarte en el mapa, medir la distancia y avisarte si te sales de la ruta. En segundo plano solo se usa mientras grabas una actividad. En el iPhone solo se usa si tocas «Ir a mi ubicación» al dibujar una ruta, para centrar el mapa.",
+                "<strong>Ubicación</strong>: para situarte en el mapa, medir la distancia y avisarte si te sales de la ruta. En segundo plano solo se usa mientras grabas una actividad. En el iPhone solo se usa si navegas o grabas con él, también con la pantalla apagada hasta que finalizas, o si tocas «Ir a mi ubicación» en el mapa.",
                 "<strong>Salud</strong>: la app lee tu frecuencia cardíaca y tus calorías durante la actividad, y guarda en la app Salud los entrenamientos que tú elijas (con su recorrido, distancia, pulso y calorías). Los datos de Salud nunca se usan para publicidad ni se comparten con terceros.",
                 "<strong>Movimiento</strong>: el podómetro, para contar pasos y cadencia.",
                 "<strong>Rutas y actividades</strong>: las rutas que dibujas o importas y el registro de tus actividades se guardan en tus dispositivos. Entre el iPhone y el Apple Watch viajan directamente, con la conexión del propio sistema de Apple.",
@@ -133,7 +133,7 @@ PRIVACY = {
         "sections": [
             ("Who we are", [f"LightSide Studio, a studio run by Lucas Longueira. Contact for any privacy matter: <a href=\"mailto:{EMAIL}\">{EMAIL}</a>."]),
             ("What the app uses and where it stays", [
-                "<strong>Location</strong>: to show you on the map, measure distance and warn you if you leave the route. In the background it's only used while you're recording an activity. On iPhone it's only used if you tap “Go to My Location” while drawing a route, to center the map.",
+                "<strong>Location</strong>: to show you on the map, measure distance and warn you if you leave the route. In the background it's only used while you're recording an activity. On iPhone it's only used if you navigate or record with it, including with the screen off until you finish, or if you tap “Go to My Location” on the map.",
                 "<strong>Health</strong>: the app reads your heart rate and calories during the activity, and saves the workouts you choose to the Health app (with their route, distance, heart rate and calories). Health data is never used for advertising or shared with third parties.",
                 "<strong>Motion</strong>: the pedometer, to count steps and cadence.",
                 "<strong>Routes and activities</strong>: the routes you draw or import and your activity records are stored on your devices. They travel directly between your iPhone and your Apple Watch over Apple's own connection.",
@@ -164,6 +164,8 @@ SUPPORT = {
         "intro": f"¿Algo no va como esperabas? Aquí tienes lo más habitual. Si no lo encuentras, escríbenos a <a href=\"mailto:{EMAIL}\">{EMAIL}</a> y te respondemos.",
         "faq": [
             ("¿Necesito el iPhone para usar Path?", "No. El Apple Watch graba, navega y guarda en Salud por sí solo. El iPhone sirve para dibujar o importar rutas, enviarlas al reloj y ver el análisis de cada actividad."),
+            ("¿Puedo usar Path sin Apple Watch?", "Sí. En el iPhone, abre Navegar, elige una ruta (o ninguna) y toca «Iniciar». Te sitúa en el mapa, te avisa si te sales y mide tiempo, distancia, ritmo y desnivel, también con la pantalla apagada. Lo que mide el reloj, como el pulso y las calorías, no está. Para pausar o terminar, toca «Controles»."),
+            ("¿Qué pasa si me quedo sin batería a mitad?", "La actividad no se pierde: se guarda cada 10 segundos, en el reloj y en el iPhone. Al volver a abrir Path puedes continuarla o finalizarla con lo que llevabas."),
             ("¿Cómo dibujo una ruta?", "En el iPhone, en Rutas, toca + y «Dibujar ruta». Toca dónde empieza y dónde acaba: la línea va sola por los caminos. Con «Con el dedo» la trazas encima del mapa y se ajusta al camino. Si quieres ir por donde no lo hay, apaga «Seguir caminos». Al terminar, guárdala en el iPhone o envíala también al reloj."),
             ("¿Los caminos que sigue son seguros?", "Son los de OpenStreetMap, un mapa que hace la gente. Que un camino aparezca no significa que sea fácil, que esté en buen estado o que se pueda pasar hoy. Antes de salir, comprueba la ruta con información local."),
             ("¿Cómo paso una ruta al reloj?", "Dibújala o abre el archivo GPX en el iPhone (desde Archivos, Mail, AirDrop o WhatsApp) y elige Path, o toca + y «Importar GPX» en Rutas. Después, «Enviar al reloj». Si el reloj no está cerca, la ruta queda en cola y se envía sola al reconectar."),
@@ -179,6 +181,8 @@ SUPPORT = {
         "intro": f"Something not working as expected? Here are the most common questions. If yours isn't here, write to <a href=\"mailto:{EMAIL}\">{EMAIL}</a> and we'll get back to you.",
         "faq": [
             ("Do I need my iPhone to use Path?", "No. Your Apple Watch records, navigates and saves to Health on its own. The iPhone is for drawing or importing routes, sending them to your watch and viewing each activity's analysis."),
+            ("Can I use Path without an Apple Watch?", "Yes. On your iPhone, open Navigate, choose a route (or none) and tap “Start”. It shows where you are on the map, warns you if you leave the route and measures time, distance, pace and climb, even with the screen off. What the watch measures, such as heart rate and calories, isn't there. To pause or finish, tap “Controls”."),
+            ("What if my battery dies halfway?", "Your activity isn't lost: it's saved every 10 seconds, on the watch and on the iPhone. When you open Path again you can continue it or finish it with what you had."),
             ("How do I draw a route?", "On your iPhone, in Routes, tap + and “Draw Route”. Tap where it starts and where it ends: the line follows the paths on its own. With “Freehand” you trace it on the map and it snaps to the path. To go where there isn't one, turn off “Follow Paths”. When you're done, save it on your iPhone or send it to your watch too."),
             ("Are the paths it follows safe?", "They come from OpenStreetMap, a map made by people. A path being there doesn't mean it's easy, in good condition or open today. Check the route with local information before you go."),
             ("How do I get a route onto my watch?", "Draw it, or open the GPX file on your iPhone (from Files, Mail, AirDrop or WhatsApp) and choose Path, or tap + and “Import GPX” in Routes. Then tap “Send to watch”. If the watch isn't nearby, the route is queued and sent automatically when it reconnects."),
